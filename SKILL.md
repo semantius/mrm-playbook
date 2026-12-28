@@ -3,10 +3,11 @@ name: mrm-playbook
 description: >-
   Build a free Marketing Resource Management (MRM) module on Semantius. Use
   for requests to build an MRM, campaign planning, marketing budget or
-  marketing calendar system, in any wording. Typical entities: Campaign,
-  Deliverable, Marketing Activity, Approval Decision, Publication, Marketing
-  Project, Budget Line, Marketing Budget, Creative Brief, Marketing Request,
-  Department, Marketing Expense. Agent-first system of record: entities,
+  marketing calendar system, in any wording. Typical entities: Campaigns,
+  Deliverables, Projects, Budget Lines, Budgets, Proofs, Review Decisions,
+  Work Requests, Departments, Assets, Asset Tags, Expenses, Vendors, Marketing
+  Activities, Creative Briefs, Campaign Results, Metrics, Project Templates,
+  Template Tasks, Marketing Plans. Agent-first system of record: entities,
   relationships, roles, permissions, rules and business logic, from a data
   model driven by metadata.
 ---
@@ -28,40 +29,38 @@ against the user's instance.
 
 **Core:**
 
-- Campaign planning. Entities: Campaign. Enums: Campaign Type.
-- Deliverable production tracking. Entities: Deliverable. Enums: Deliverable
-  Type.
+- Campaign planning. Entities: Campaigns. Enums: Campaign Type, Marketing
+  Channel.
+- Projects and deliverables. Entities: Deliverables, Projects. Enums:
+  Deliverable Type, Project Type.
+- Budget planning. Entities: Budget Lines, Budgets. Enums: Expense Category.
+- Review and approval. Entities: Proofs, Review Decisions, Deliverables.
 
 **Common:**
 
-- Campaign activities. Entities: Marketing Activity. Enums: Marketing
-  Channel.
-- Review and approval. Entities: Approval Decision, Deliverable.
-- Content calendar. Entities: Publication, Deliverable. Enums: Deliverable
-  Type, Marketing Channel.
-- Marketing projects. Entities: Deliverable, Marketing Project. Enums:
-  Deliverable Type.
-- Marketing budgets. Entities: Budget Line, Marketing Budget. Enums: Expense
-  Category.
-- Creative briefs. Entities: Creative Brief.
-- Marketing requests. Entities: Marketing Request, Department. Enums:
-  Request Type.
-- Expense tracking. Entities: Marketing Budget, Marketing Expense. Enums:
+- Work requests. Entities: Work Requests, Departments. Enums: Request Type.
+- Asset library. Entities: Assets, Asset Tags. Enums: Asset Type.
+- Expense tracking. Entities: Expenses, Budget Lines, Vendors. Enums:
   Expense Category.
+- Marketing activities. Entities: Marketing Activities. Enums: Activity
+  Type, Marketing Channel.
+- Creative briefs. Entities: Creative Briefs.
+- Campaign results. Entities: Campaign Results, Metrics, Campaigns.
+- Project templates. Entities: Project Templates, Template Tasks, Projects.
+  Enums: Project Type.
+- Marketing plans. Entities: Marketing Plans, Campaigns.
 
 **Also available:**
 
-- Asset library. Entities: Digital Asset. Enums: Asset Type.
-- Marketing plans. Entities: Marketing Plan.
-- Project templates. Entities: Project Template, Template Deliverable,
-  Deliverable, Marketing Project.
-- Vendor directory. Entities: Vendor. Enums: Supplier Category.
-- Approval routes. Entities: Approval Route, Approval Route Step, Approval
-  Decision, Deliverable. Enums: Deliverable Type.
-- Asset tagging. Entities: Asset Tag, Digital Asset.
-- Project milestones. Entities: Project Milestone, Marketing Project.
-- Project teams. Entities: Project Member, Marketing Project. Enums:
-  Marketing Role.
+- Target audiences. Entities: Target Audiences, Campaigns.
+- Brand guidelines. Entities: Brand Guidelines.
+- Promoted products. Entities: Products, Campaigns.
+- Resource planning. Entities: Resource Allocations, Team Members, Projects.
+  Enums: Job Role.
+- Usage rights. Entities: Usage Rights, Assets.
+- Approval workflows. Entities: Approval Stages, Approval Workflows,
+  Deliverables, Proofs, Review Decisions.
+- Marketing goals. Entities: Marketing Goals, Metrics. Enums: Goal Type.
 
 **On request:**
 
@@ -70,61 +69,69 @@ the user that they exist. Show the whole list when the user wants to see it.
 When the user asks for one, in the initial request or later, build it with
 these entities as the starting point. Reuse the ones the module already has.
 
-- Campaign milestones. Entities: Campaign Milestone.
-- Campaign results. Entities: Campaign Result, Performance Metric.
-- Campaign templates. Entities: Campaign Template, Campaign Template
-  Activity, Marketing Activity.
-- Marketing goals. Entities: Marketing Goal.
-- Products promoted. Entities: Product.
-- Target audiences. Entities: Target Audience.
-- Asset collections. Entities: Asset Collection, Digital Asset.
-- Brand guidelines. Entities: Brand, Brand Guideline.
-- Review rounds. Entities: Approval Decision, Deliverable, Review Round.
-- Budget split by department. Entities: Budget Line, Department, Marketing
-  Budget.
-- Capacity planning. Entities: Marketing Project, Team Member, Work
-  Assignment.
-- Content ideas. Entities: Content Idea.
-- Marketing programs. Entities: Marketing Program.
-- Purchase orders. Entities: Marketing Budget, Purchase Order, Vendor.
-- Regional marketing. Entities: Region.
-- Vendor invoices. Entities: Vendor, Vendor Invoice.
-- Brand templates. Entities: Brand Template.
-- Time tracking. Entities: Marketing Project, Time Entry.
-- Agency work agreements. Entities: Statement of Work, Vendor.
-- Budget requests. Entities: Budget Request, Marketing Budget.
-- Key messages. Entities: Key Message.
-- Product launches. Entities: Product, Product Launch.
-- Shared cost splitting. Entities: Budget Line, Expense Split, Marketing
-  Budget, Marketing Expense.
-- Usage rights. Entities: Digital Asset, Usage License.
-- Vendor contracts. Entities: Vendor, Vendor Contract.
-- Budget transfers. Entities: Budget Line, Budget Transfer, Marketing
-  Budget.
-- Ledger account coding. Entities: Ledger Account, Marketing Expense.
-- Budgets in several currencies. Entities: Currency, Exchange Rate,
-  Marketing Budget, Marketing Expense.
-- Changing hours in capacity planning. Entities: Marketing Project, Team
-  Capacity, Team Member, Work Assignment.
-- Claim substantiation. Entities: Claim Evidence, Marketing Claim.
-- Endorsements and testimonials. Entities: Endorsement.
-- Influencer agreements. Entities: Endorsement, Endorser.
-- Itemized purchase orders. Entities: Marketing Budget, Purchase Order,
-  Purchase Order Line, Vendor.
-- Labor cost rates. Entities: Hourly Rate, Marketing Project, Time Entry.
-- Promotional material ordering. Entities: Location, Material Order,
-  Material Order Line, Promotional Item.
-- Promotional offers. Entities: Promotional Offer.
-- Shared campaign funding. Entities: Budget Line, Funding Share, Marketing
-  Budget.
-- Talent releases. Entities: Digital Asset, Talent Release.
-- Translated versions. Entities: Deliverable, Localized Version.
-- Work sprints. Entities: Deliverable, Work Sprint.
-- Timesheet approval. Entities: Marketing Project, Time Entry, Timesheet.
-- Vendor rates. Entities: Vendor, Vendor Rate.
-- Project risks. Entities: Marketing Project, Project Risk.
-- Shared cost rules. Entities: Budget Line, Expense Split, Marketing
-  Budget, Marketing Expense, Shared Cost Rule, Shared Cost Rule Share.
+- Asset collections. Entities: Asset Collections, Assets, Collection
+  Assets.
+- Invoices. Entities: Invoices, Vendors.
+- Milestones. Entities: Milestones.
+- Purchase orders. Entities: Budget Lines, Purchase Orders, Vendors.
+- Campaign targets. Entities: Campaign Results, Campaign Targets, Metrics.
+- Vendor contacts. Entities: Vendor Contacts, Vendors.
+- Project status updates. Entities: Projects, Status Updates.
+- Asset versions. Entities: Asset Versions, Assets.
+- Campaign approvals. Entities: Campaign Approvals.
+- Request forms. Entities: Form Answers, Form Questions, Request Forms,
+  Work Requests.
+- Vendor contracts. Entities: Vendor Contracts, Vendors.
+- Design templates. Entities: Design Templates.
+- Event planning. Entities: Campaigns, Events.
+- Time tracking. Entities: Projects, Team Members, Time Entries.
+- Campaign templates. Entities: Campaign Templates, Template Activities.
+- GL accounts. Entities: Budget Lines, Expenses, GL Accounts.
+- Project teams. Entities: Project Team Members, Projects.
+- Multiple brands. Entities: Brands.
+- Spend forecasts. Entities: Budget Lines, Spend Forecasts.
+- Asset share links. Entities: Asset Share Links, Assets.
+- Brief templates. Entities: Brief Templates, Creative Briefs.
+- Expense allocations. Entities: Budget Lines, Expense Allocations,
+  Expenses.
+- Media plans. Entities: Campaigns, Media Placements, Vendors.
+- Publishing schedule. Entities: Campaigns, Deliverables, Publications.
+- Regions. Entities: Regions.
+- Budget transfers. Entities: Budget Lines, Budget Transfers, Budgets.
+- Content ideas. Entities: Content Ideas.
+- Advertising claims. Entities: Advertising Claims, Claim Evidence.
+- Influencer partnerships. Entities: Influencer Agreements, Influencers.
+- Offers. Entities: Offers.
+- Campaign teams. Entities: Campaign Members, Campaigns.
+- Marketing material orders. Entities: Marketing Materials, Material Order
+  Lines, Material Orders.
+- Planning around time off. Entities: Resource Allocations, Team Members,
+  Time Off.
+- Talent releases. Entities: Assets, Talent Releases.
+- Brand compliance checks. Entities: Brand Guidelines, Compliance Checks,
+  Proofs.
+- Disclaimers. Entities: Disclaimers.
+- File upload requests. Entities: Assets, Upload Requests.
+- Review checklists. Entities: Checklist Answers, Checklist Items, Proofs,
+  Review Checklists.
+- Sprints. Entities: Projects, Sprints.
+- Timesheet approval. Entities: Team Members, Time Entries, Timesheets.
+- Translations. Entities: Deliverables, Translations.
+- Hourly rates. Entities: Hourly Rates, Projects, Time Entries.
+- Project risks. Entities: Project Risks.
+- Foreign currency spend. Entities: Budgets, Currencies, Exchange Rates,
+  Expenses.
+- Budget scenarios. Entities: Budget Lines, Budget Scenarios, Budgets,
+  Scenario Amounts.
+- Shared cost rules. Entities: Budget Lines, Expense Allocations,
+  Expenses, Shared Cost Rule Lines, Shared Cost Rules.
+- Asset categories. Entities: Asset Categories, Assets.
+- Cost centers. Entities: Budget Lines, Cost Centers, Expenses.
+- Grouped media plans. Entities: Media Placements, Media Plans.
+- Invoice lines. Entities: Budget Lines, Invoice Lines, Invoices.
+- Media outlets. Entities: Media Outlets, Media Placements.
+- Purchase order lines. Entities: Budget Lines, Purchase Order Lines,
+  Purchase Orders.
 
 **Related domains:**
 
@@ -133,30 +140,85 @@ with the entities it shares with this playbook. A shared entity may already
 exist on the instance, also under another name: look for it first and link
 to it.
 
+- Accounting (Cost Centers, Currencies, Departments, Exchange Rates, GL
+  Accounts, Invoices, Products, Purchase Order Lines, Purchase Orders, Time
+  Off, Vendors)
+- Procurement (Cost Centers, Currencies, Departments, Exchange Rates, GL
+  Accounts, Invoices, Purchase Order Lines, Purchase Orders, Vendors)
 - Marketing Automation
-- Web Content Management
-- Customer Relationship Management (Currency, Product, Region)
-- Accounting (Currency, Department, Exchange Rate, Ledger Account,
-  Location, Product, Purchase Order, Vendor, Vendor Invoice)
-- Procurement (Currency, Department, Exchange Rate, Ledger Account,
-  Location, Purchase Order, Vendor, Vendor Invoice)
-- Event Management
+- Customer Relationship Management (Currencies, Products)
 - Marketing Analytics
-- Human Resources (Department, Location)
-- Channel Partner Management
-- Public Relations
-- Media Buying
+- Event Management
+- Partner Marketing Funds
+- Human Resources (Cost Centers, Departments, Time Off)
+- Social Media Management
+- Web Content Management (Products)
 
-Similar products: Aprimo, Optimizely Content Marketing Platform, Lytho,
-Uptempo, Adobe Workfront, Planful for Marketing, Wrike, CoSchedule,
+Similar products: Aprimo, Wrike, Adobe Workfront, CoSchedule, Lytho,
+Optimizely Content Marketing Platform, Uptempo, Planful for Marketing,
 IntelligenceBank.
 
 **Notes (modeling facts the build applies):**
 
-- Marketing Activity holds its kind, such as mailing, webinar or ad, as a
-  field.
-- Deliverable records whether it shows an AI-generated person and that this
-  is disclosed (New York advertising law).
+- Starting a Project from a Project Template creates one Deliverable for
+  each Template Task, due by its duration.
+- Deliverables record the evidence for their objective claims (FTC
+  advertising substantiation).
+- Deliverables record an endorser's connection to the company and its
+  disclosure (FTC endorsement rules).
+- Deliverables record whether they show an AI-made performer and how this is
+  disclosed (New York advertising law).
+
+**Implementation notes (not part of the build):**
+
+What systems of this kind can do with these entities beyond keeping their
+records, such as exchanging data with another system, the most used first.
+The module works without it, with records entered by hand. A note belongs to
+all the entities it names: when one of them is not built, because the user
+left out its feature or the entity, the note is dropped too. Set none of it
+up during the build, and do not ask about it. Step 5 writes it down for the
+user.
+
+- Markup on images, PDFs and videos (Proofs, Review Decisions): Let
+  reviewers draw and comment directly on a proof and compare two versions
+  side by side.
+- File conversion (Assets): Create other sizes and formats of an image or
+  video.
+- Result import from ad and analytics tools (Campaign Results): Fetch
+  figures such as clicks, leads and spend from ad platforms and analytics
+  tools on a schedule.
+- Design tool connection (Assets, Proofs): Let designers open, save and
+  submit files from Adobe Creative Cloud or similar programs.
+- Marketing calendar in Outlook or Google Calendar (Campaigns, Marketing
+  Activities): Show campaign and activity dates in the calendars people
+  already use.
+- Text drafting with AI (Creative Briefs, Deliverables): Draft briefs,
+  copy or images with an AI service for people to edit.
+- Actual cost import from accounting (Budget Lines, Expenses): Bring
+  posted and paid amounts from the accounting system into expenses.
+- File storage connection (Assets, Deliverables): Link files kept in
+  Google Drive, OneDrive, Dropbox or Box.
+- Publishing to channels (Assets, Marketing Activities): Send approved
+  assets and content to the website system or the social media accounts.
+- Campaign exchange with the CRM (Campaign Results, Campaigns): Send
+  campaigns to the CRM and bring lead and revenue totals back.
+- Automatic image tagging (Asset Tags, Assets): Recognize what an image or
+  video shows and suggest tags.
+- Automatic brand and compliance check (Brand Guidelines, Proofs): Check
+  text and images against the brand rules and required statements with
+  artificial intelligence before a person reviews them.
+- Email campaign sync (Marketing Activities): Show emails from the email
+  marketing tool in the marketing calendar.
+- Invoice capture from email (Expenses, Invoices): Read invoices sent to
+  an email address and enter their data.
+- Online editing of design templates (Design Templates): Let people fill
+  in a locked design template in the browser and produce the finished file.
+- Removal of expired assets (Assets, Usage Rights): Take an asset out of
+  the library and shared links on the day its rights end.
+- Stock image search (Assets): Search a stock image provider and bring
+  licensed images into the library.
+- Purchase order import (Purchase Orders): Take over purchase orders from
+  the purchasing or ERP system.
 
 Requirements, checked first in step 1. Nothing is built before
 they are met. Anything missing is offered together, not one
@@ -230,18 +292,18 @@ up front.
    Then ask upfront: "We recommend a short questionnaire first, so the setup
    fits your company. Or we can implement the common setup now." In the same
    message, tell the user what else is possible: "On request we can also add
-   Campaign milestones, Campaign results, Campaign templates, Marketing
-   goals, Products promoted and 39 more. Just ask if you want to see the
-   full list." This is information, not a question.
+   Asset collections, Invoices, Milestones, Purchase orders, Campaign
+   targets and 47 more. Just ask if you want to see the full list." This is
+   information, not a question.
 
    If the user chooses the common setup, or gives no preference, include the
-   core features and the common features (Campaign activities, Review and
-   approval, Content calendar, Marketing projects, Marketing budgets,
-   Creative briefs, Marketing requests, Expense tracking), and apply any
-   feature choices already named in the request. Also available features
-   (Asset library, Marketing plans, Project templates, Vendor directory,
-   Approval routes, Asset tagging, Project milestones, Project teams) are
-   included only when the request or questionnaire chooses them.
+   core features and the common features (Work requests, Asset library,
+   Expense tracking, Marketing activities, Creative briefs, Campaign
+   results, Project templates, Marketing plans), and apply any feature
+   choices already named in the request. Also available features (Target
+   audiences, Brand guidelines, Promoted products, Resource planning, Usage
+   rights, Approval workflows, Marketing goals) are included only when the
+   request or questionnaire chooses them.
 
    If the user chooses the questionnaire, ask which features to include, in
    two messages. The core features are always included and are not listed.
@@ -276,3 +338,20 @@ up front.
    are the headline result and must always be shown. Never omit
    them, paraphrase them, or partially restate them. Never skip
    the verification run that produces them.
+
+   Before that response, write `mrm-automations-requirements.md` with the
+   implementation notes whose entities are all in the module now, in the
+   folder you work in, or hand it to the user as a file when there is none.
+   Leave out every note with an entity that was not built. For each one:
+   what has to happen, the entities it works with, how the work is done by
+   hand until then, and what is to be decided (the tool, the connection, how
+   often). Set nothing up and ask nothing. When no note is left, write no
+   file.
+
+   After the counts, tell the user in one sentence where the file is and
+   that the module works without it.
+
+   The user can have any of them set up later, in a separate session, or
+   connect it with a tool such as Zapier. When you are asked to, pick the
+   most direct way the other tool supports: a webhook if it can send its
+   changes, otherwise a schedule for the agent, otherwise a file import.

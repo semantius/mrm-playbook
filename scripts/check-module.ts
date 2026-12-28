@@ -20,7 +20,7 @@ import { spawnSync } from "node:child_process";
 
 const MODULE_NAME = "Marketing Resource Management";
 const MODULE_SLUG = "mrm";
-const KEY_ENTITIES: string[] = ["Campaign","Deliverable","Marketing Activity","Approval Decision","Publication","Marketing Project","Budget Line","Marketing Budget","Creative Brief","Marketing Request","Department","Marketing Expense","Digital Asset","Marketing Plan","Project Template","Template Deliverable","Vendor","Approval Route","Approval Route Step","Asset Tag","Project Milestone","Project Member"];
+const KEY_ENTITIES: string[] = ["Campaigns","Deliverables","Projects","Budget Lines","Budgets","Proofs","Review Decisions","Work Requests","Departments","Assets","Asset Tags","Expenses","Vendors","Marketing Activities","Creative Briefs","Campaign Results","Metrics","Project Templates","Template Tasks","Marketing Plans","Target Audiences","Brand Guidelines","Products","Resource Allocations","Team Members","Usage Rights","Approval Stages","Approval Workflows","Marketing Goals"];
 
 type Module = { id: number; module_name: string; module_slug: string };
 type Entity = {

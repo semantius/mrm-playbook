@@ -1,8 +1,8 @@
 # MRM Playbook
 
 Free Marketing Resource Management (MRM) playbook skill: give it to Meta
-Muse, Grok Bot or Claude Code and your agent builds it for you: Campaign,
-Deliverable, Marketing Activity, Approval Decision, and more.
+Muse, Grok Bot or Claude Code and your agent builds it for you: Campaigns,
+Deliverables, Projects, Budget Lines, and more.
 
 Plan your marketing, allocate the budget, and reconcile every dollar of
 spend back to the plan. Your agent builds it as a module on
@@ -14,17 +14,19 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Marketing Resource Management module. The common setup includes
-Campaign planning, Deliverable production tracking, Campaign activities,
-Review and approval, Content calendar, Marketing projects, Marketing
-budgets, Creative briefs, Marketing requests, Expense tracking.
+Campaign planning, Projects and deliverables, Budget planning, Review and
+approval, Work requests, Asset library, Expense tracking, Marketing
+activities, Creative briefs, Campaign results, Project templates, Marketing
+plans.
 
-Common setup entities: Campaign, Deliverable, Marketing Activity, Approval
-Decision, Publication, Marketing Project, Budget Line, Marketing Budget,
-Creative Brief, Marketing Request, Department, Marketing Expense.
+Common setup entities: Campaigns, Deliverables, Projects, Budget Lines,
+Budgets, Proofs, Review Decisions, Work Requests, Departments, Assets, Asset
+Tags, Expenses, Vendors, Marketing Activities, Creative Briefs, Campaign
+Results, Metrics, Project Templates, Template Tasks, Marketing Plans.
 
-Also available in the questionnaire: Asset library, Marketing plans, Project
-templates, Vendor directory, Approval routes, Asset tagging, Project
-milestones, Project teams.
+Also available in the questionnaire: Target audiences, Brand guidelines,
+Promoted products, Resource planning, Usage rights, Approval workflows,
+Marketing goals.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module
