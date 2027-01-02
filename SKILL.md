@@ -1,13 +1,13 @@
 ---
 name: mrm-playbook
 description: >-
-  Build a free Marketing Resource Management (MRM) module on Semantius. Use
-  for requests to build an MRM, campaign planning, marketing budget or
-  marketing calendar system, in any wording. Typical entities: Campaigns,
-  Deliverables, Projects, Budget Lines, Budgets, Proofs, Review Decisions,
-  Work Requests, Departments, Assets, Asset Tags, Expenses, Vendors, Marketing
-  Activities, Creative Briefs, Campaign Results, Metrics, Project Templates,
-  Template Tasks, Marketing Plans. Agent-first system of record: entities,
+  Build a free Marketing Resource Management (MRM) module on Semantius. Also
+  use for requests to build campaign planning, marketing budget or marketing
+  calendar systems, in any wording. Typical entities: Campaigns, Deliverables,
+  Projects, Budget Lines, Budgets, Proofs, Review Decisions, Work Requests,
+  Departments, Assets, Asset Tags, Expenses, Vendors, Marketing Activities,
+  Creative Briefs, Campaign Results, Metrics, Project Templates, Template
+  Tasks, Marketing Plans. Agent-first system of record: entities,
   relationships, roles, permissions, rules and business logic, from a data
   model driven by metadata.
 ---
@@ -29,38 +29,60 @@ against the user's instance.
 
 **Core:**
 
-- Campaign planning. Entities: Campaigns. Enums: Campaign Type, Marketing
-  Channel.
-- Projects and deliverables. Entities: Deliverables, Projects. Enums:
-  Deliverable Type, Project Type.
-- Budget planning. Entities: Budget Lines, Budgets. Enums: Expense Category.
-- Review and approval. Entities: Proofs, Review Decisions, Deliverables.
+- Campaign planning. Plan every marketing campaign with its purpose, dates,
+  owner, channels and status in one shared calendar. Entities: Campaigns.
+  Enums: Campaign Type, Marketing Channel.
+- Projects and deliverables. Run the work as projects and track every piece
+  to be produced with owner, due date and status. Entities: Deliverables,
+  Projects. Enums: Deliverable Type, Project Type.
+- Budget planning. Set the marketing budget and divide it into lines by
+  category and campaign. Entities: Budget Lines, Budgets. Enums: Expense
+  Category.
+- Review and approval. Send each version of a deliverable to reviewers and
+  keep their decisions. Entities: Proofs, Review Decisions, Deliverables.
 
 **Common:**
 
-- Work requests. Entities: Work Requests, Departments. Enums: Request Type.
-- Asset library. Entities: Assets, Asset Tags. Enums: Asset Type.
-- Expense tracking. Entities: Expenses, Budget Lines, Vendors. Enums:
-  Expense Category.
-- Marketing activities. Entities: Marketing Activities. Enums: Activity
-  Type, Marketing Channel.
-- Creative briefs. Entities: Creative Briefs.
-- Campaign results. Entities: Campaign Results, Metrics, Campaigns.
-- Project templates. Entities: Project Templates, Template Tasks, Projects.
-  Enums: Project Type.
-- Marketing plans. Entities: Marketing Plans, Campaigns.
+- Work requests. Take in requests for marketing work from other departments
+  and accept, decline or schedule them. Entities: Work Requests, Departments.
+  Enums: Request Type.
+- Asset library. Keep approved images, videos and documents so that people
+  find and reuse them. Entities: Assets, Asset Tags. Enums: Asset Type.
+- Expense tracking. Record planned and actual expenses with vendors against
+  the budget. Entities: Expenses, Budget Lines, Vendors. Enums: Expense
+  Category.
+- Marketing activities. Break a campaign into the emails, ads, posts and
+  events it consists of, each with its own channel, dates and owner. Entities:
+  Marketing Activities. Enums: Activity Type, Marketing Channel.
+- Creative briefs. Write down goal, message, audience and requirements
+  before creative work starts. Entities: Creative Briefs.
+- Campaign results. Record results such as leads, clicks and revenue for a
+  campaign by date. Entities: Campaign Results, Metrics, Campaigns.
+- Project templates. Set up the usual steps of a kind of project once and
+  start new projects from them. Entities: Project Templates, Template Tasks,
+  Projects. Enums: Project Type.
+- Marketing plans. Write the plan of a year or quarter with its priorities
+  and group the campaigns under it. Entities: Marketing Plans, Campaigns.
 
 **Also available:**
 
-- Target audiences. Entities: Target Audiences, Campaigns.
-- Brand guidelines. Entities: Brand Guidelines.
-- Promoted products. Entities: Products, Campaigns.
-- Resource planning. Entities: Resource Allocations, Team Members, Projects.
+- Target audiences. Describe the audiences once and choose them for
+  campaigns. Entities: Target Audiences, Campaigns.
+- Brand guidelines. Publish the rules for logo, color, type and tone where
+  everyone can read them. Entities: Brand Guidelines.
+- Promoted products. Link campaigns to the products or services they
+  promote. Entities: Products, Campaigns.
+- Resource planning. Plan who works on what for how many hours and see who
+  is overbooked. Entities: Resource Allocations, Team Members, Projects.
   Enums: Job Role.
-- Usage rights. Entities: Usage Rights, Assets.
-- Approval workflows. Entities: Approval Stages, Approval Workflows,
-  Deliverables, Proofs, Review Decisions.
-- Marketing goals. Entities: Marketing Goals, Metrics. Enums: Goal Type.
+- Usage rights. Keep the license terms of bought images, music and other
+  content, with where and until when each may be used. Entities: Usage Rights,
+  Assets.
+- Approval workflows. Set up once who must review which kind of work in
+  which order, such as brand first and then legal. Entities: Approval Stages,
+  Approval Workflows, Deliverables, Proofs, Review Decisions.
+- Marketing goals. Set measurable targets and link campaigns to the target
+  they serve. Entities: Marketing Goals, Metrics. Enums: Goal Type.
 
 **On request:**
 
@@ -307,15 +329,15 @@ up front.
 
    If the user chooses the questionnaire, ask which features to include, in
    two messages. The core features are always included and are not listed.
-   List the common features with the entities each holds, say "We recommend
-   including all of these" and ask whether the user wants them all. The
-   reply is "all", "none" or the features the user wants. After the answer,
-   list the also available features the same way, without a recommendation,
-   and ask "Do you want any of these too?" The reply is "none", "all" or the
-   features the user wants. With one feature in a list, ask in the singular.
-   An included feature brings all its entities and enums. A feature that is
-   not included brings none of them. An entity that an included feature also
-   has is still built.
+   List the common features, each with what it does and the entities it
+   holds, say "We recommend including all of these" and ask whether the user
+   wants them all. The reply is "all", "none" or the features the user
+   wants. After the answer, list the also available features the same way,
+   without a recommendation, and ask "Do you want any of these too?" The
+   reply is "none", "all" or the features the user wants. With one feature
+   in a list, ask in the singular. An included feature brings all its
+   entities and enums. A feature that is not included brings none of them.
+   An entity that an included feature also has is still built.
 
    After the questionnaire or the common setup, do not ask a second scope
    question.
